@@ -1,16 +1,38 @@
-## Hi there 👋
 
-<!--
-**sanaalzahrah/sanaalzahrah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Sana Alzahrah</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Data Science | Data Analytics | Business Intelligence
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+I am a Data Science student with an interest in data analytics, business intelligence, and data-driven decision-making.
+
+I am passionate about transforming raw data into meaningful insights and developing practical solutions to real-world business challenges.
+
+## Technical Skills
+
+| Area | Tools & Technologies |
+| --- | --- |
+| Programming | Python |
+| Databases | SQL |
+| Business Intelligence | Power BI |
+| Data Analysis | Microsoft Excel, Pandas |
+| Data Visualization | Power BI, Matplotlib |
+| Machine Learning | Supervised and Unsupervised Learning |
+
+## Areas of Interest
+
+- Data Analytics
+- Business Intelligence
+- Data Visualization
+- Machine Learning
+- Decision Support Systems
+
+## Connect with Me
+
+- [LinkedIn](https://www.linkedin.com/in/sana-a-915708215)
+- Riyadh, Saudi Arabia
